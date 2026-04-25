@@ -1,0 +1,17 @@
+# LTspice generated outputs
+*.raw
+*.op.raw
+*.log
+*.net
+*.fft
+*.four
+
+# LTspice backups and autosaves
+*.bak
+*.tmp
+*~
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
